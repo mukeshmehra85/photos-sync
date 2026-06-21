@@ -1,0 +1,6 @@
+{
+  "name": "Google Photos Downloader",
+  "description": "Automatically download your Google Photos and videos to your local drive or folder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

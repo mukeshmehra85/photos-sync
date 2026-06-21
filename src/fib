@@ -1,0 +1,7 @@
+apiKey: "AIzaSyBFgOJXTyHrd2JFxGM5oJYAj9MKMx5db50",
+  authDomain: "mukesh-map.firebaseapp.com",
+  databaseURL: "https://mukesh-map.firebaseio.com",
+  projectId: "mukesh-map",
+  storageBucket: "mukesh-map.firebasestorage.app",
+  messagingSenderId: "866188275778",
+  appId: "1:866188275778:web:006c724cf3b3a17e237ddb"
